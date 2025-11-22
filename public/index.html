@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple REST API Frontend</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>User Management</h1>
+
+    <!-- Add User Form -->
+    <div class="form-container">
+        <h2>Add New User</h2>
+        <input type="text" id="name" placeholder="Enter name">
+        <input type="email" id="email" placeholder="Enter email">
+        <button onclick="addUser()">Add User</button>
+    </div>
+
+    <h2>All Users</h2>
+    <div id="users"></div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
